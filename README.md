@@ -48,7 +48,7 @@ Reusable Android framework with a generic **smoke crawler** that auto-explores *
 
 ## Tech
 
-| | |
+| Area | Stack |
 |---|---|
 | **AI / Agents** | Claude (Agent SDK, Claude Code skills), MCP servers, prompt engineering, LLM-driven test generation |
 | **Automation** | Playwright (Python), Appium + UiAutomator2, Selenium, TestNG, Pytest |
@@ -63,13 +63,13 @@ Reusable Android framework with a generic **smoke crawler** that auto-explores *
 
 ## Experience
 
-**QA Automation Engineer** — Disrupt.com (formerly Gaditek) · *Sep 2023 – Present*
+**QA Automation Engineer** — Disrupt.com (formerly Gaditek) · *Sep 2023 – Present*  
 Test design and execution for Android and iOS apps; Playwright regression automation for a consumer web platform; API and integration validation with Postman; JMeter performance scripts; event-tracking verification in Mixpanel. Built and rolled out AI-assisted automation workflows using prompt engineering and no-code/low-code platforms to cover new features faster.
 
-**Associate SQA Engineer** — Shispare Pvt. Ltd. · *Mar 2023 – Aug 2023*
+**Associate SQA Engineer** — Shispare Pvt. Ltd. · *Mar 2023 – Aug 2023*  
 End-to-end manual testing for warehouse-management products, structured bug reporting, sprint planning with dev/design/product, and performance-bottleneck analysis.
 
-**Junior SQA Engineer** — Kalsoft · *Feb 2022 – Mar 2023*
+**Junior SQA Engineer** — Kalsoft · *Feb 2022 – Mar 2023*  
 Test-case authoring in TestRail for enterprise telecom apps, web and database validation, exploratory testing of pre-beta software, and client-facing issue reproduction.
 
 ---
